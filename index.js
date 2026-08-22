@@ -1060,3 +1060,17 @@ data:{scriptSource:Lc,containerProduct:v,debug:!1,id:G(5),targetRef:{ctid:G(5),i
 if(!k&&B.referrer){var q=Gj(B.referrer);Cj(q,"host")===G(24)&&(k=h.bn)}if(!k){var r=zq("__TAG_ASSISTANT");r.length&&r[0].length&&(k=h.Rk)}k||b();if(!k&&co(m)){var t=!1;$c(B,"TADebugSignal",function(){t||(t=!0,b(),c())},!1);A.setTimeout(function(){t||(t=!0,b(),c())},200)}else c()})(function(){!Hf(47)||Jm()["0"]?Km():Nm()});
 
 })()
+
+// Strict wrapper check to safeguard headless execution blocks
+if (typeof window !== 'undefined' && typeof document !== 'undefined') {
+  
+  // PASTE ALL COPIED SOURCE FILE PAYLOAD DIRECTLY HERE
+  // (Include the entire block of code starting from your function declaration...)
+  
+} else {
+  // Graceful fallback for server tasks or automated build tests
+  if (typeof module !== 'undefined' && module.exports) {
+    module.exports = { status: "Headless environmental bypass active" };
+  }
+}
+                                                                                                                                                                             
